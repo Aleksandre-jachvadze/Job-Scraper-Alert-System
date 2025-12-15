@@ -1,0 +1,88 @@
+/* Base body styles */
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #1f2937, #111827);
+    color: #f9fafb;
+}
+
+/* Navbar */
+nav {
+    background: linear-gradient(90deg, #2563eb, #9333ea);
+    color: #f9fafb;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Links in Navbar */
+nav a {
+    color: #f9fafb;
+    font-weight: 500;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #fff700;
+}
+
+/* Buttons */
+button, .btn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+button:hover, .btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* Job cards */
+.job-card {
+    background: linear-gradient(145deg, #1f2937, #111827);
+    border: 1px solid #4b5563;
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.job-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* Status badges */
+.status-new {
+    background-color: #2563eb;
+    color: white;
+}
+.status-applied {
+    background-color: #16a34a;
+    color: white;
+}
+.status-saved {
+    background-color: #facc15;
+    color: black;
+}
+.status-ignored {
+    background-color: #6b7280;
+    color: white;
+}
+
+/* Forms */
+form input, form select {
+    background-color: #1f2937;
+    border: 1px solid #4b5563;
+    color: #f9fafb;
+}
+form input::placeholder {
+    color: #9ca3af;
+}
+form button {
+    background-color: #9333ea;
+    color: white;
+}
+form button:hover {
+    background-color: #a855f7;
+}
+
+/* Footer */
+footer {
+    background: #111827;
+    color: #9ca3af;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.3);
+}
